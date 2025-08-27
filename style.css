@@ -1,0 +1,11 @@
+div {
+    background-color: lightgrey;
+    color: green;
+            }   
+.container{
+    border-radius:10px;
+         }    
+.center{
+    text-align: center;
+    color:black;
+}
